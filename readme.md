@@ -51,3 +51,10 @@ Moves or renames files.
 mv old.txt new.txt
 ```
 
+### touch 
+Creates a new file.
+
+```bash
+touch readme.md
+```
+
