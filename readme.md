@@ -44,3 +44,10 @@ Copies files.
 cp file1.txt file2.txt
 ```
 
+### mv
+Moves or renames files.
+
+```bash
+mv old.txt new.txt
+```
+
