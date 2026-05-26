@@ -102,3 +102,10 @@ Switches branches
 git checkout master
 ```
 
+### git merge 
+Merges branches
+
+```bash
+git merge branch-name
+```
+
