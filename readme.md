@@ -95,3 +95,10 @@ Lists or creates branches
 git branch or git -b
 ```
 
+### git checkout
+Switches branches 
+
+```bash
+git checkout master
+```
+
