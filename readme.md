@@ -66,3 +66,11 @@ Initializes a Git respository.
 ```bash
 git init
 ```
+
+### git status
+Shows respository status.
+
+```bash
+git status
+```
+
