@@ -88,3 +88,10 @@ Commits staged changes
 git commit -m 'added command'
 ```
 
+### git branch
+Lists or creates branches
+
+```bash
+git branch or git -b
+```
+
