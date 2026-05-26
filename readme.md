@@ -37,3 +37,10 @@ Removes files or directories.
 rm file.txt
 ```
 
+### cp
+Copies files.
+
+```bash
+cp file1.txt file2.txt
+```
+
