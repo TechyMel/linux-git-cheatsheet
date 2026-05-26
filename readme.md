@@ -109,3 +109,10 @@ Merges branches
 git merge branch-name
 ```
 
+### git push 
+Pushes commits to GitHub
+
+```bash
+git push -u origin main
+```
+
