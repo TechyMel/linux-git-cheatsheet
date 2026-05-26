@@ -116,3 +116,10 @@ Pushes commits to GitHub
 git push -u origin main
 ```
 
+### git pull
+Pulls updates from remote respository
+
+```bash
+git pull -u origin main
+```
+
