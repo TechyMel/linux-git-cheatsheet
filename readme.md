@@ -74,3 +74,10 @@ Shows respository status.
 git status
 ```
 
+### git add
+Stages files for commit before you commit do this 
+
+```bash
+git add readme.md
+```
+
