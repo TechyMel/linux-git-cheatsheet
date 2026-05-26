@@ -58,3 +58,11 @@ Creates a new file.
 touch readme.md
 ```
 
+## Git Commands
+
+### git init
+Initializes a Git respository.
+
+```bash
+git init
+```
