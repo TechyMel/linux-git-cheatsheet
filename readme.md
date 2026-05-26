@@ -22,3 +22,11 @@ Changes directory.
 ```bash
 cd Documents
 ```
+
+### mkdir
+Creates a new directory.
+
+```bash
+mkdir sample-repo
+```
+
