@@ -8,3 +8,10 @@ Displays the current working directory.
 ```bash
 pwd
 ```
+
+### ls
+Lists files and directories.
+
+```bash
+ls
+```
