@@ -30,3 +30,10 @@ Creates a new directory.
 mkdir sample-repo
 ```
 
+### rm
+Removes files or directories.
+
+```bash
+rm file.txt
+```
+
