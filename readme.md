@@ -15,3 +15,10 @@ Lists files and directories.
 ```bash
 ls
 ```
+
+###cd
+Changes directory.
+
+```bash
+cd Documents
+```
