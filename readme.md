@@ -81,3 +81,10 @@ Stages files for commit before you commit do this
 git add readme.md
 ```
 
+### git commit
+Commits staged changes
+
+```bash
+git commit -m 'added command'
+```
+
